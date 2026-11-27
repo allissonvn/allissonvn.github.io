@@ -13,7 +13,7 @@ export const profile = {
     "Estudante de Sistemas de Informação — IFBA",
     "Técnico em Informática — IF Baiano",
   ],
-  stack: ["Java", "Node.js", "Express", "MongoDB", "Dart"],
+  stack: ["Java", "Node.js", "Express", "MongoDB"],
   tools: ["TypeScript", "Python", "React", "Vite", "Git", "GitHub"],
 };
 
