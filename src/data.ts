@@ -19,13 +19,15 @@ export const profile = {
 
 export type Project = {
   name: string;
+  repository?: string;
   lang: string;
   description: string;
 };
 
 export const projects: Project[] = [
   {
-    name: "Sistema de Gerenciamento de Servicos",
+    name: "Sistema de Gerenciamento de Serviços",
+    repository: "Sistema-de-Gerenciamento-de-Servicos",
     lang: "Node.js · Express · MongoDB · React · Vite",
     description:
       "Sistema fullstack desenvolvido em equipe com Scrum para gerenciar serviços em motores elétricos. Inclui clientes, produtos, fornecedores, funcionários, estoque e serviços, com API REST, filtros, ordenação e inativação de registros.",
