@@ -19,6 +19,7 @@ export type Project = {
 };
 
 export const projects: Project[] = [
-  { name: "MRU", lang: "Java", description: "Projeto em Java. Código e README no repositório." },
-  { name: "BuscaA", lang: "Java", description: "Projeto em Java. Código e README no repositório." },
+  { name: "Sistema de Gerenciamento de Servicos", lang: "Node.js, Express, MongoDB, React, Vite", description: "Sistema fullstack em equipe (Scrum) para gerenciar serviços em motores elétricos: clientes, produtos, fornecedores, funcionários, estoque e serviços. API REST com filtros, ordenação e inativação de registros." },
+  { name: "MRU", lang: "Java", description: "Simula sensores de ruído, ordena as leituras e identifica pares de sensores com diferença de média acima de um limiar. Inclui análise de complexidade (Big-O)." },
+  { name: "BuscaA", lang: "Java", description: "Encontra o menor caminho em um mapa de cidade virtual com ruas de mão única e dupla. Compara 3 heurísticas pelo custo e pelos nós expandidos." },
 ];
