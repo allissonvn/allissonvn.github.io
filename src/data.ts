@@ -1,25 +1,45 @@
-// Edite aqui: o site inteiro lê estes dados.
 export const profile = {
   name: "Allisson Viana",
   github: "allissonvn",
-  lead: "Desenvolvedor de software. Escrevo código em TypeScript, Python e Java.",
-  about: [
-    "Gosto de transformar problemas em código que funciona e que outras pessoas conseguem manter.",
-    "Trabalho com mais de uma linguagem porque cada projeto pede uma ferramenta diferente. Estou sempre aprendendo e lendo código de outros projetos.",
+  email: "allissonviana2@gmail.com",
+  linkedin: "https://www.linkedin.com/in/allisson-viana-04639026b/",
+  role: "Desenvolvedor Back-End Júnior",
+  lead: "Construo APIs e aplicações em Java e Node.js, com atenção à clareza do código e às necessidades de quem usa o sistema.",
+  about:
+    "Antes de direcionar minha carreira para o desenvolvimento, passei dois anos em suporte técnico. Essa experiência me ensinou a investigar a causa dos problemas, documentar soluções e explicar assuntos técnicos com clareza. Hoje, levo essa prática para o desenvolvimento com foco em depuração, comunicação e experiência de uso.",
+  location: "Vitória da Conquista, BA",
+  objective: "Em busca de uma oportunidade como desenvolvedor back-end júnior ou estagiário.",
+  education: [
+    "Estudante de Sistemas de Informação — IFBA",
+    "Técnico em Informática — IF Baiano",
   ],
-  stack: ["TypeScript", "Python", "Java", "Git", "GitHub"],
-  contact: "Quer falar sobre um projeto ou oportunidade? O jeito mais rápido de me encontrar é pelo GitHub.",
+  stack: ["Java", "Node.js", "Express", "MongoDB", "Dart"],
+  tools: ["TypeScript", "Python", "React", "Vite", "Git", "GitHub"],
 };
 
 export type Project = {
-  name: string; // nome do repositório
+  name: string;
   lang: string;
   description: string;
-  forkOf?: string; // preencha se for fork
 };
 
 export const projects: Project[] = [
-  { name: "Sistema de Gerenciamento de Servicos", lang: "Node.js, Express, MongoDB, React, Vite", description: "Sistema fullstack em equipe (Scrum) para gerenciar serviços em motores elétricos: clientes, produtos, fornecedores, funcionários, estoque e serviços. API REST com filtros, ordenação e inativação de registros." },
-  { name: "MRU", lang: "Java", description: "Simula sensores de ruído, ordena as leituras e identifica pares de sensores com diferença de média acima de um limiar. Inclui análise de complexidade (Big-O)." },
-  { name: "BuscaA", lang: "Java", description: "Encontra o menor caminho em um mapa de cidade virtual com ruas de mão única e dupla. Compara 3 heurísticas pelo custo e pelos nós expandidos." },
+  {
+    name: "Sistema de Gerenciamento de Servicos",
+    lang: "Node.js · Express · MongoDB · React · Vite",
+    description:
+      "Sistema fullstack desenvolvido em equipe com Scrum para gerenciar serviços em motores elétricos. Inclui clientes, produtos, fornecedores, funcionários, estoque e serviços, com API REST, filtros, ordenação e inativação de registros.",
+  },
+  {
+    name: "MRU",
+    lang: "Java",
+    description:
+      "Simulador de sensores de ruído que ordena leituras e identifica pares com diferença de média acima de um limiar. O projeto também explora análise de complexidade (Big-O).",
+  },
+  {
+    name: "BuscaA",
+    lang: "Java",
+    description:
+      "Busca o menor caminho em um mapa de cidade virtual com ruas de mão única e dupla, comparando três heurísticas pelo custo e pelo número de nós expandidos.",
+  },
 ];
