@@ -19,7 +19,6 @@ export type Project = {
 };
 
 export const projects: Project[] = [
-  { name: "acex", lang: "Python", description: "Projeto em Python. Código e README no repositório." },
   { name: "MRU", lang: "Java", description: "Projeto em Java. Código e README no repositório." },
   { name: "BuscaA", lang: "Java", description: "Projeto em Java. Código e README no repositório." },
 ];
