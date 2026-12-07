@@ -122,11 +122,65 @@ h2 { max-width: 18ch; margin-bottom: 0; font-size: clamp(2rem, 4vw, 3.25rem); li
 .experience-card > span:nth-of-type(2) { color: var(--text); }
 .experience-card p { margin: .75rem 0 0; color: var(--muted); font-size: .85rem; line-height: 1.65; }
 
-.skill-groups { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
-.skill-group h3, .education h3 { margin-bottom: 1rem; color: var(--muted); font: .76rem var(--mono); text-transform: uppercase; letter-spacing: .04em; }
-.tag-list { display: flex; flex-wrap: wrap; gap: .6rem; padding: 0; list-style: none; }
-.tag-list li { padding: .45rem .8rem; border: 1px solid var(--line); border-radius: 4px; color: var(--text); font: .82rem var(--mono); }
-.skill-group:first-child .tag-list li { border-color: rgba(181, 135, 48, .55); color: var(--text); }
+.stack-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  gap: 1rem;
+}
+.stack-card {
+  min-width: 0;
+  padding: clamp(1.2rem, 2.6vw, 1.65rem);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+}
+.stack-card h3 { margin-bottom: .8rem; font-size: 1.1rem; font-weight: 500; line-height: 1.25; }
+.stack-card-featured {
+  grid-row: span 3;
+  display: flex;
+  flex-direction: column;
+  padding: clamp(1.4rem, 3.4vw, 2.2rem);
+  border-color: rgba(181, 135, 48, .45);
+  border-top: 3px solid var(--gold);
+  background: radial-gradient(ellipse at top right, rgba(181, 135, 48, .16), transparent 65%), var(--surface);
+}
+.stack-card-featured h3 { color: var(--gold-text); font-size: clamp(1.6rem, 3vw, 2.2rem); letter-spacing: -.035em; }
+.stack-description { max-width: 36ch; margin-bottom: 1rem; color: var(--muted); font-size: .95rem; line-height: 1.6; }
+.stack-tags { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0; padding: 0; list-style: none; }
+.stack-tags li {
+  padding: .4rem .6rem;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  color: var(--text);
+  font: .8rem/1.35 var(--mono);
+}
+.stack-card-featured .stack-tags li { border-color: rgba(181, 135, 48, .45); }
+.stack-projects { margin-top: auto; padding-top: clamp(1.5rem, 3vw, 2rem); }
+.stack-projects h4, .education h3 {
+  margin: 0 0 .75rem;
+  color: var(--muted);
+  font: .76rem var(--mono);
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+.stack-projects ul { display: grid; gap: .5rem; margin: 0; padding: 0; list-style: none; }
+.stack-projects a {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: .75rem;
+  min-height: 44px;
+  padding: .65rem .75rem;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: rgba(28, 35, 37, .34);
+  color: var(--text);
+  text-decoration: none;
+}
+.stack-projects a:hover, .stack-projects a:focus-visible { border-color: var(--gold-text); }
+.stack-projects strong { display: block; font-size: .9rem; font-weight: 500; line-height: 1.35; }
+.stack-project-technologies { display: block; margin-top: .25rem; color: var(--muted); font: .73rem/1.45 var(--mono); }
+.stack-project-arrow { color: var(--gold-text); font-family: var(--mono); }
 .education { margin-top: 2.7rem; padding-top: 1.7rem; border-top: 1px solid var(--line); }
 .education p { margin: .45rem 0; color: var(--muted); }
 .education p span { padding-right: .4rem; color: var(--gold-text); font-family: var(--mono); }
@@ -191,6 +245,8 @@ h2 { max-width: 18ch; margin-bottom: 0; font-size: clamp(2rem, 4vw, 3.25rem); li
   body::after { mask-image: radial-gradient(ellipse at 100% 36%, #000 4%, transparent 69%); }
   .hero { min-height: 0; grid-template-columns: 1fr; gap: 3rem; }
   .terminal { max-width: 560px; transform: none; }
+  .stack-grid { grid-template-columns: minmax(0, 1fr); }
+  .stack-card-featured { grid-row: auto; }
   .project-carousel { --visible-projects: 2; }
 }
 @media (max-width: 560px) {
@@ -201,7 +257,7 @@ h2 { max-width: 18ch; margin-bottom: 0; font-size: clamp(2rem, 4vw, 3.25rem); li
   .site-nav { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .25rem; }
   .site-nav a { justify-items: center; padding-inline: .2rem; font-size: .84rem; }
   .hero { padding-block: 4.5rem; }
-  .about-grid, .skill-groups { grid-template-columns: 1fr; gap: 1.5rem; }
+  .about-grid { grid-template-columns: 1fr; gap: 1.5rem; }
   .experience-card { max-width: 420px; }
   .projects-heading { align-items: start; flex-direction: column; gap: 1.2rem; }
   .projects-actions { width: 100%; justify-content: space-between; }

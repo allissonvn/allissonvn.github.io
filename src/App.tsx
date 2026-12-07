@@ -1,6 +1,7 @@
 import { useEffect, useRef } from "react";
 import Header from "./components/Header";
 import Projects from "./components/Projects";
+import Stack from "./components/Stack";
 import { profile } from "./data";
 
 const githubUrl = `https://github.com/${profile.github}`;
@@ -88,30 +89,7 @@ export default function App() {
           </div>
         </section>
 
-        <section className="section wrap" id="stack">
-          <div className="section-heading" data-reveal="">
-            <p className="eyebrow">Ferramentas</p>
-            <h2>Tecnologias que uso e estudo.</h2>
-          </div>
-          <div className="skill-groups" data-reveal="">
-            <div className="skill-group">
-              <h3>Back-end</h3>
-              <ul className="tag-list">
-                {profile.stack.map((item) => <li key={item}>{item}</li>)}
-              </ul>
-            </div>
-            <div className="skill-group secondary-skills">
-              <h3>Também no meu fluxo</h3>
-              <ul className="tag-list">
-                {profile.tools.map((item) => <li key={item}>{item}</li>)}
-              </ul>
-            </div>
-          </div>
-          <div className="education" data-reveal="">
-            <h3>Formação</h3>
-            {profile.education.map((item) => <p key={item}><span aria-hidden="true">↳</span> {item}</p>)}
-          </div>
-        </section>
+        <Stack githubUrl={githubUrl} />
 
         <Projects githubUrl={githubUrl} />
 

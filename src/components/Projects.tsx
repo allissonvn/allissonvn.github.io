@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { projects } from "../data";
+import { projects, projectRepositoryUrl } from "../data";
 
 export default function Projects({ githubUrl }: { githubUrl: string }) {
   const track = useRef<HTMLDivElement>(null);
@@ -82,7 +82,7 @@ export default function Projects({ githubUrl }: { githubUrl: string }) {
             <p className="project-description">{project.description}</p>
             <a
               className="project-link mono"
-              href={`${githubUrl}/${encodeURIComponent(project.repository ?? project.name)}`}
+              href={projectRepositoryUrl(githubUrl, project)}
               aria-label={`Abrir repositório de ${project.name}`}
               target="_blank"
               rel="noreferrer"
