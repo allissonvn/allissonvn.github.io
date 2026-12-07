@@ -1,6 +1,7 @@
 import { useEffect, useRef } from "react";
 import Header from "./components/Header";
-import { profile, projects } from "./data";
+import Projects from "./components/Projects";
+import { profile } from "./data";
 
 const githubUrl = `https://github.com/${profile.github}`;
 
@@ -112,33 +113,7 @@ export default function App() {
           </div>
         </section>
 
-        <section className="section wrap" id="projetos">
-          <div className="section-heading projects-heading" data-reveal="">
-            <div>
-              <p className="eyebrow">Projetos</p>
-              <h2>Prática, curiosidade e código.</h2>
-            </div>
-            <a className="text-link mono" href={githubUrl} target="_blank" rel="noreferrer">Ver GitHub <span aria-hidden="true">↗</span></a>
-          </div>
-          <div className="project-grid">
-            {projects.map((project) => (
-              <article className="project-card" key={project.name} data-reveal="">
-                <h3>{project.name}</h3>
-                <p className="project-stack mono">{project.lang}</p>
-                <p className="project-description">{project.description}</p>
-                <a
-                  className="project-link mono"
-                  href={`${githubUrl}/${encodeURIComponent(project.repository ?? project.name)}`}
-                  aria-label={`Abrir repositório de ${project.name}`}
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  Abrir repositório <span aria-hidden="true">↗</span>
-                </a>
-              </article>
-            ))}
-          </div>
-        </section>
+        <Projects githubUrl={githubUrl} />
 
         <section className="contact-section" id="contato">
           <div className="wrap contact-inner" data-reveal="">

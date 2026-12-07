@@ -26,18 +26,18 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    name: "Sistema de Gerenciamento de Serviços",
-    repository: "Sistema-de-Gerenciamento-de-Servicos",
-    lang: "Node.js · Express · MongoDB · React · Vite",
-    description:
-      "Sistema fullstack desenvolvido em equipe com Scrum para gerenciar serviços em motores elétricos. Inclui clientes, produtos, fornecedores, funcionários, estoque e serviços, com API REST, filtros, ordenação e inativação de registros.",
-  },
-  {
     name: "Agenda de Eventos do Campus",
     repository: "Agenda-Eventos-Campus",
     lang: "Flutter · Dart · Python · FastAPI · PostgreSQL · Docker",
     description:
       "Aplicativo desenvolvido no IFBA para consultar eventos do campus, filtrar palestras e oficinas, confirmar presença e comentar. Integra uma API REST com autenticação JWT e paginação de eventos e comentários.",
+  },
+  {
+    name: "Sistema de Gerenciamento de Serviços",
+    repository: "Sistema-de-Gerenciamento-de-Servicos",
+    lang: "Node.js · Express · MongoDB · React · Vite",
+    description:
+      "Sistema fullstack desenvolvido em equipe com Scrum para gerenciar serviços em motores elétricos. Inclui clientes, produtos, fornecedores, funcionários, estoque e serviços, com API REST, filtros, ordenação e inativação de registros.",
   },
   {
     name: "MRU",
